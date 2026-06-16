@@ -1,13 +1,23 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>books</title>
-  </head>
-  <body>
-    <div id="app"></div>
-    <script type="module" src="/src/main.js"></script>
-  </body>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>📚 BookShelf</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="container">
+    <ul><li><strong>📚 BookShelf</strong></li></ul>
+  </nav>
+  <main class="container">
+    <h1 class="site-title">📚 BookShelf</h1>
+    <p class="site-subtitle">A curated list of must-read books</p>
+    <div id="books-grid" class="books-grid">
+      <p>Loading books...</p>
+    </div>
+  </main>
+  <script type="module" src="src/main.js"></script>
+</body>
 </html>
